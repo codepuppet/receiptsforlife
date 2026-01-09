@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="Receipt is a private, lightweight iOS journal for tiny moments — quick entries with high emotional payoff over time." />
+    <title>Receipt — A Private Journal for Tiny Moments</title>
+
+    <style>
+        :root {
+            --bg: #0b0c10;
+            --card: #12141b;
+            --text: #e9ecf1;
+            --muted: #a7b0c0;
+            --accent: #7dd3fc;
+            --border: rgba(255, 255, 255, .08);
+            --shadow: 0 10px 30px rgba(0, 0, 0, .35);
+            --radius: 16px;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: radial-gradient(1200px 800px at 20% 0%, rgba(125, 211, 252, .18), transparent 60%),
+                radial-gradient(900px 700px at 80% 20%, rgba(167, 139, 250, .14), transparent 55%),
+                var(--bg);
+            color: var(--text);
+            line-height: 1.55;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none
+        }
+
+        a:hover {
+            text-decoration: underline
+        }
+
+        header {
+            padding: 48px 18px 20px;
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        .brand {
+            display: flex;
+            gap: 14px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            object-fit: cover;
+            box-shadow: var(--shadow);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 32px
+        }
+
+        .subtitle {
+            margin-top: 10px;
+            color: var(--muted);
+            max-width: 70ch
+        }
+
+        nav {
+            margin-top: 16px;
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        main {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 18px
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1.2fr .8fr;
+            gap: 16px;
+        }
+
+        @media (max-width:860px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+        }
+
+        .card {
+            background: rgba(18, 20, 27, .88);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 18px;
+        }
+
+        h2 {
+            margin: 0 0 10px;
+            font-size: 18px
+        }
+
+        ul {
+            margin-left: 20px
+        }
+
+        ol {
+            margin-left: 22px
+        }
+
+        .pill {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            font-size: 12px;
+            margin: 6px 6px 0 0;
+            color: var(--muted);
+        }
+
+        .ctaRow {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 14px;
+            align-items: center;
+        }
+
+        .btn {
+            padding: 10px 14px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, .06);
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        .hr {
+            height: 1px;
+            background: var(--border);
+            margin: 16px 0;
+            border: 0;
+        }
+
+        .note {
+            color: var(--muted);
+            font-size: 13px;
+            margin-top: 10px;
+        }
+
+        .kicker {
+            color: var(--muted);
+            font-size: 13px;
+            margin: 2px 0 12px;
+        }
+
+        footer {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 20px 18px 40px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <!-- Replace with your icon file -->
+            <img src="receipt-400.png" alt="Receipt app icon" class="logo" />
+            <div>
+                <h1>Receipt</h1>
+                <div class="subtitle">
+                    A private, lightweight iOS journal for tiny moments — short entries that act like timestamped proof
+                    that something meaningful happened.
+                    No feeds. No streaks. No pressure.
+                </div>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#howto">How to Use</a>
+            <a href="#freepremium">Free vs Premium</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#support">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </nav>
+    </header>
+
+    <main class="grid">
+
+        <section class="card" id="features">
+            <h2>What Receipt does</h2>
+            <p>
+                Receipt helps you capture life as it actually happens — in fragments.
+                A “receipt” can be a sentence, a feeling, a tiny note, or a small win:
+                “Coffee with Sam ☕️” · “Late-night Target run 🛒” · “Felt weirdly hopeful today 🌤️”.
+            </p>
+            <p class="kicker">
+                Designed for 10-second interactions with high emotional payoff over time.
+            </p>
+
+            <div>
+                <span class="pill">Private by default</span>
+                <span class="pill">Offline-first</span>
+                <span class="pill">Local storage</span>
+                <span class="pill">No social</span>
+                <span class="pill">No accounts</span>
+            </div>
+
+            <hr class="hr" />
+
+            <h2>Core experience</h2>
+            <ul>
+                <li><strong>Fast entries:</strong> Write a line, optionally add an emoji, save. Done.</li>
+                <li><strong>Timeline:</strong> A calm, chronological view grouped by day.</li>
+                <li><strong>Search:</strong> Find moments by words and emojis (and more with Premium).</li>
+                <li><strong>Throwbacks:</strong> “On this day” moments from prior years, gently surfaced.</li>
+                <li><strong>Soft delete:</strong> Deletions are reversible (when supported) and sync-friendly.</li>
+            </ul>
+
+            <h2 style="margin-top:18px;">How throwbacks work</h2>
+            <p class="subtitle">
+                Throwbacks show entries from the same month/day in previous years.
+                They refresh when the app returns to the foreground and can be hidden for the day.
+            </p>
+            <ul>
+                <li><strong>Lightweight:</strong> A small card at the top of the timeline.</li>
+                <li><strong>Optional:</strong> Hide “for today” anytime.</li>
+                <li><strong>Emotion-first:</strong> Designed for nostalgia, not metrics.</li>
+            </ul>
+
+            <div class="ctaRow">
+                <!-- Replace with your App Store link and badge file -->
+                <a href="YOUR_APP_STORE_LINK">
+                    <img src="app-store-badge.svg" alt="Download on the App Store" style="height:44px;width:auto;" />
+                </a>
+
+                <a class="btn" href="privacy.html">Read the Privacy Policy</a>
+            </div>
+
+            <p class="note">
+                Tip: Keep entries tiny. Receipt is strongest when you write the moment, not the story.
+            </p>
+        </section>
+
+        <aside class="card" id="howto">
+            <h2>Quick Start</h2>
+            <ol>
+                <li>Tap <strong>+</strong> to add a new receipt.</li>
+                <li>Write a short line (or just an emoji).</li>
+                <li>Add vibes if you want (emoji chips).</li>
+                <li>Tap <strong>Save</strong>.</li>
+                <li>Scroll your timeline later for an instant memory hit.</li>
+            </ol>
+
+            <h2 id="freepremium" style="margin-top:18px;">Free vs Premium</h2>
+            <p>
+                Receipt is free for simple, text-based journaling.
+                Premium unlocks deeper ways to remember.
+            </p>
+
+            <ul>
+                <li><strong>Free:</strong> Text + emoji receipts, timeline, basic search, throwbacks.</li>
+                <li><strong>Premium:</strong> Photos, people tags, advanced filters, and more.</li>
+            </ul>
+
+            <p class="subtitle" style="margin-top:12px;">
+                <strong>Important:</strong> In the free version, <strong>Photos</strong> and <strong>People</strong> are
+                disabled.
+                You can still include names or photo notes in your text if you’d like.
+            </p>
+
+            <h2 style="margin-top:18px;">Premium includes</h2>
+            <ul>
+                <li><strong>Photos:</strong> Attach photos to receipts and browse photo moments.</li>
+                <li><strong>People tags:</strong> Add names as chips and filter by person.</li>
+                <li><strong>Advanced search & filters:</strong> Filter by vibe, person, photos-only, and combine
+                    filters.</li>
+                <li><strong>Privacy controls:</strong> Optional app lock (Face ID / Touch ID with fallback).</li>
+                <li><strong>iCloud sync (planned):</strong> Optional cross-device syncing when available.</li>
+                <li><strong>Year in Receipts (planned):</strong> A gentle yearly recap you can export.</li>
+            </ul>
+
+            <h2 id="privacy" style="margin-top:18px;">Privacy</h2>
+            <p>
+                Receipt is private by default and designed to work offline.
+                There are no social features and no required accounts.
+            </p>
+            <p class="note">
+                For full details, see the <a href="privacy.html">Privacy Policy</a>.
+            </p>
+
+            <h2 id="support" style="margin-top:18px;">Support</h2>
+            <p>
+                Questions or feedback?
+                <a href="mailto:codepuppet@hotmail.com">YOUR_EMAIL</a>
+            </p>
+
+            <p class="note">
+                Want to suggest a vibe pack, copy tweak, or accessibility improvement? Email is the best way to reach
+                us.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer>
+        © <span id="year"></span> Receipt ·
+        <a href="privacy.html">Privacy Policy</a>
+
+        <script>
+            document.getElementById( "year" ).textContent = new Date().getFullYear();
+        </script>
+    </footer>
+
+</body>
+
+</html>
